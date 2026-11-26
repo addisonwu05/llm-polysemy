@@ -2,12 +2,15 @@
 
 **Sci-FM @ COLM 2026 Oral**
 
+[![Sci-FM @ COLM 2026 Oral](https://img.shields.io/badge/Sci--FM%20%40%20COLM%202026-Oral-6f42c1?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABcAAAAgCAMAAADOixOHAAAAwFBMVEX///8AAAD///////////////////////////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADs9ti4AAAAMHRSTlP9AARVaK%2BKLtIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACMHliPAAAAqUlEQVR42q3RQQKEIAgFUPiCeP8TD6RmGu2GVj5QwQgsJMbgPQiwRlTOBIHh/koQavArQV2J6uktd0ByZ/lP/XRscbu85u2uRcoKuf2Mby%2BpM1BzzzewJzR3fDhby3xPtOWeQLnWTQ1luV/Rp4tHNV0%2Bh4hHHW1Pv8r6Y%2Bty31/HOf7pw31hTeOcmNOe7q0In%2B4LWLhf3OpW71eHe2v%2Bf0e1z1WMdPRp%2BgNvuwPxOQl26AAAAABJRU5ErkJggg%3D%3D)](https://colmweb.org/)
 [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.00410)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/addisonwu05/llm-polysemy-outputs)
 
 [Jasin Cekinmez](https://jasincekinmez.github.io/)\*, [Addison J. Wu](https://addisonwu05.github.io/)\*, [Raja Marjieh](https://raja-marjieh.github.io/), [Thomas L. Griffiths](https://cocosci.princeton.edu/tom/index.php) — Princeton University
 
 \*Equal contribution
+
+<img src="assets/logos/princeton.png" alt="Princeton University" height="44">
 
 ![How text-to-image and text models resolve polysemous words](paper_figures/polysemy_core_figure.png)
 
