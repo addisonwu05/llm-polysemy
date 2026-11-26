@@ -4,7 +4,7 @@
 
 <a href="https://colmweb.org/"><img src="assets/badges/scifm.png" alt="Sci-FM @ COLM 2026 Oral" height="28"></a>
 [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.00410)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/addisonwu05/llm-polysemy-outputs)
+[![Dataset](https://img.shields.io/badge/dataset-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/addisonwu05/llm-polysemy-outputs)
 
 [Jasin Cekinmez](https://jasincekinmez.github.io/)\*, [Addison J. Wu](https://addisonwu05.github.io/)\*, [Raja Marjieh](https://raja-marjieh.github.io/), [Thomas L. Griffiths](https://cocosci.princeton.edu/tom/index.php) — Princeton University
 
